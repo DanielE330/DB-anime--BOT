@@ -1,8 +1,10 @@
 import telebot
 from telebot import types
-from DB import db
+from db import db
 
-bot = telebot.TeleBot('YOUR_TELEGRAM_BOT_TOKEN')  
+TOKEN = open("TOKEN.txt")
+bot = telebot.TeleBot(TOKEN.read())  
+TOKEN.close()
 
 ANIME_DATA = db.ANIME_DATA
 
